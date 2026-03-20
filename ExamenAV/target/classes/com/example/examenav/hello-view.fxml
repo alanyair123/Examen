@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane prefHeight="406.0" prefWidth="600.0">
+         <children>
+            <Button layoutX="60.0" layoutY="305.0" mnemonicParsing="false" onAction="#Mostrar" text="Circulo" />
+            <Button layoutX="144.0" layoutY="302.0" mnemonicParsing="false" onAction="#Onensena" prefHeight="31.0" prefWidth="77.0" text="Rectangulo" />
+            <Circle fx:id="circulo" fill="DODGERBLUE" layoutX="76.0" layoutY="206.0" radius="54.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
+            <Rectangle fx:id="rectangle" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="140.0" layoutX="140.0" layoutY="145.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="97.0" />
+            <Label fx:id="resultado" layoutX="408.0" layoutY="268.0" prefHeight="17.0" prefWidth="29.0" />
+            <Button layoutX="282.0" layoutY="305.0" mnemonicParsing="false" text="Cuadrado" />
+            <Button layoutX="402.0" layoutY="305.0" mnemonicParsing="false" text="Area" />
+            <Button layoutX="514.0" layoutY="305.0" mnemonicParsing="false" text="Limpiar" />
+            <TextField fx:id="text1" layoutX="334.0" layoutY="152.0" />
+            <TextField fx:id="text2" layoutX="334.0" layoutY="188.0" />
+         </children>
+      </Pane>
+   </children>
+</VBox>
